@@ -31,7 +31,8 @@ details stay behind the control center.
 
 ## Packages
 
-- `@trdlabs/sdk` - planned public SDK package.
+- [`@trdlabs/sdk`](https://www.npmjs.com/package/@trdlabs/sdk) - public
+  TypeScript SDK package.
 
 ## Public And Private Boundaries
 
